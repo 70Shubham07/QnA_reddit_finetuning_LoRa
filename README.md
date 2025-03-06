@@ -21,6 +21,7 @@ This repository contains a set of scripts and notebooks designed to generate que
 
 ### 2. **`genai_3.ipynb`**
 - **Purpose**:
+  - Parses the question-answer pairs generated in the previous step and enriches the question texts with the short stories.
   - Runs the entire training pipeline for a language model.
   - Generates outputs for the first 5 questions using:
     1. The **base model** (before fine-tuning).
