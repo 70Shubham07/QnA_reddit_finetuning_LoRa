@@ -1,0 +1,43 @@
+FINETUNED VERSION IS
+
+  The intruder is a former employee of the company where #16 worked.
+ORIGINAL IS
+ The intruder works at a place where #4 worked.
+
+
+
+
+FINETUNED VERSION IS
+
+  The police figured out that #4 worked with #9 because they found #9's body.
+ORIGINAL IS
+ The police have figured out that #4 worked at the same place as #9, perhaps too risky to have done that.
+
+
+
+
+FINETUNED VERSION IS
+
+  The intruder is obsessed with his targets and feels a sense of satisfaction when he finds them.
+ORIGINAL IS
+ The intruder finds the targets "worth it".
+
+
+
+
+FINETUNED VERSION IS
+
+  The intruder is confused and doesn't understand why #16 disappeared.
+ORIGINAL IS
+ The intruder saw movement within #16's house today and wants to check it out to figure out what happened to #16.
+
+
+
+
+FINETUNED VERSION IS
+
+  The intruder feels a sense of regret and remorse for his mistakes, as he is aware that he will not give up until he finds Miss Riley.
+ORIGINAL IS
+ The intruder considers himself "stupid" and "careless" for being too curious and leaving a trail of clues that could lead back to him.
+
+
