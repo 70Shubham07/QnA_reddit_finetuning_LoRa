@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.env
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb-meta
+
+# VS Code
+.vscode/
+
+# Model and tokenizer artifacts
+model/
+model_small/
+tokenizer_small/
+*.zip
+
+# Generated datasets and outputs
+qa_pairs_output_ff.txt
+answers_*.txt
+unit_test_sample_outs_*.txt
+
+# Docker/OS noise (optional)
+.DS_Store
+Thumbs.db
