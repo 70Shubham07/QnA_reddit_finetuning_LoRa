@@ -1,4 +1,3 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/JXZbFTaY)
 # README
 
 ## Project Overview
@@ -6,6 +5,11 @@
 This repository contains a set of scripts and notebooks designed to generate question-answer pairs from short stories using the Ollama model, train a language model on the generated dataset, and evaluate its performance. The key components of the project are described below.
 
 ---
+
+## Provenance & Attribution
+- Generated with LLMs (e.g., ChatGPT/Ollama) to assist drafting code, notebooks, and documentation.
+- All content has been manually reviewed and audited for correctness and safety.
+- Human authors curated prompts, validated outputs, and corrected errors where needed.
 
 ## Files and Functionalities
 
